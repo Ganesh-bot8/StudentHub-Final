@@ -1,0 +1,8 @@
+{
+  "name": "StudentHub",
+  "description": "Your personal learning and career development platform with AI Career Mentor, career roadmaps, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "rootDir": ".",
+    "outDir": "dist-server",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "server.ts",
+    "firebase-applet-config.json",
+    "src/env.ts",
+    "src/app.ts",
+    "src/db/**/*",
+    "src/lib/firebase-admin.ts",
+    "src/middleware/**/*",
+    "src/routes/**/*",
+    "src/services/**/*",
+    "src/data/**/*"
+  ]
+}

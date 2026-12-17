@@ -3,4 +3,5 @@ node_modules/
 dist/
 *.db
 instance/
-.env.example
+!.env.example
+.env.*

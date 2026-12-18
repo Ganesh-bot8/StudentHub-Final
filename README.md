@@ -1,57 +1,184 @@
-# StudentHub
+🚀 StudentHub
 
-**Learn. Build. Grow. Get Hired.**
+Learn. Build. Grow. Get Hired.
 
-StudentHub is a full-stack career, learning, and engineering workspace tailored for Indian college and engineering students.
+An AI-Powered All-in-One Career, Learning & Professional Development Platform for Students.
 
-## Tech Stack
+StudentHub is a comprehensive, full-stack digital ecosystem designed to empower Indian college and engineering students throughout their academic and professional journey.
 
-- **Frontend:** React 19, TypeScript, Vite 6, Tailwind CSS 4
-- **Backend:** Node.js, Express 4 (`server.ts` / `src/app.ts`)
-- **Database & ORM:** PostgreSQL + Drizzle ORM (`src/db/schema.ts`, `drizzle/`)
-- **Authentication:** Cookie-backed sessions (`HttpOnly`, `SameSite=Lax`) + optional Firebase Auth Google Sign-In
-- **AI Coaching:** Google Gemini (`@google/genai`) server-side in `src/routes/mentor.ts`
-- **External API Hub:** Centralized integration layer in `src/integrations/` with TTL caching, retries, rate limits, and graceful degradation
+It bridges the gap between academic learning and industry requirements by bringing personalized career guidance, structured learning roadmaps, coding practice, internships, scholarships, hackathons, project collaboration, and professional portfolio development into one unified platform.
 
-## Key Modules
+Instead of switching between multiple websites and tools, students can discover opportunities, develop in-demand skills, build real-world projects, collaborate with peers, and prepare for successful careers—all in one place.
 
-1. **Dashboard** — Weekly learning targets, roadmap breakdown, matched India Opportunity Hub recommendations, and unified deadlines.
-2. **India Opportunity Hub & Application Pipeline** — Verified Indian portals (NSP, NAPS, AICTE, NCS, SWAYAM/NPTEL, SIH, IAS Summer Research, Skill India Digital) + Greenhouse, Lever, GitHub Open Source, Codeforces, and optional Adzuna India feeds, with 1-click bookmarking, reminders, reporting, and stage tracking.
-3. **Learning Roadmaps & Learning Hub** — Structured discipline roadmaps, custom milestone builders, curated technical docs (including freeCodeCamp, W3Schools, Oracle Dev.java), and live multi-provider resource search (DEV/Forem, GitHub Repos, Stack Overflow Q&A, optional YouTube).
-4. **Coding Practice & Live Contests** — Timeout-guarded Web Worker JavaScript DSA runner + live Codeforces contest schedule.
-5. **Project Hub, Hackathon Hub & Teams** — Public project collaboration, verified hackathons, 12-character team invite codes, milestones, and submission snapshots.
-6. **Student Community** — Threaded discussions, project feedback, peer-review requests, and bookmarks.
-7. **Resume & Public Portfolio Studios** — Multi-template ATS resume builder and shareable public portfolio pages.
-8. **Student Planner, Notes & Tasks, Notifications, AI Mentor & Admin Console** — Unified deadline feed, study notes, API connector sync management, and content moderation.
+---
 
-## Optional API Keys (₹0 Free Setup)
+🎯 Our Mission
 
-StudentHub boots and works out of the box using PostgreSQL, public zero-key APIs (Greenhouse, Lever, GitHub, DEV/Forem, Stack Exchange, Codeforces), and verified official Indian portal links. Optional keys unlock extra capabilities:
+To make quality learning resources, career guidance, and professional opportunities accessible to every student by transforming the way students learn, collaborate, build, and grow.
 
-| Variable | Purpose | Required? |
-| --- | --- | --- |
-| `GEMINI_API_KEY` | Enables AI Career Mentor coaching | Optional (returns `503`/`500` config notice if unset) |
-| `YOUTUBE_API_KEY` | Enables live YouTube tutorial/playlist search in Learning Hub | Optional |
-| `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` | Enables Adzuna India internship/fresher search | Optional |
-| `GITHUB_TOKEN` | Raises GitHub API rate limit | Optional |
-| `FOREM_API_KEY` | Optional DEV/Forem API key | Optional |
-| `STACKEXCHANGE_KEY` | Raises Stack Exchange API quota | Optional |
-| `ADMIN_BOOTSTRAP_SECRET` | Allows verified server-side admin role elevation | Optional |
+✨ Core Features
 
-See `.env.example` for all environment variables.
+1. 📊 Smart Student Dashboard
 
-## Local Development & Verification
+- Personalized student dashboard.
+- Weekly learning targets and progress tracking.
+- Learning roadmap breakdown.
+- Upcoming deadlines and unified notifications.
+- Relevant career and opportunity recommendations.
 
-```bash
-npm install
-npm test
-npm run lint
-npm run build
-npm run dev
-```
+2. 🇮🇳 India Opportunity Hub
 
-## Production Deployment (Render)
+- Discover internships, scholarships, apprenticeships, and fresher jobs.
+- Explore government and private-sector opportunities.
+- Access verified Indian opportunity portals.
+- Discover hackathons, research programs, and skill-development initiatives.
+- Bookmark opportunities and track application progress.
+- Manage applications through a centralized application pipeline.
 
-Configured in `render.yaml`:
-- Build command: `npm install && npm run build`
-- Start command: `npm run start` (`node dist-server/server.js`)
+3. 🧠 AI-Powered Career Mentor
+
+- AI-assisted career guidance using Google Gemini.
+- Personalized learning and career recommendations.
+- Support for identifying learning priorities.
+- Guidance for academic and professional growth.
+
+4. 📚 Learning Roadmaps & Learning Hub
+
+- Structured learning roadmaps for technical disciplines.
+- Custom learning paths and milestone creation.
+- Curated programming tutorials and technical documentation.
+- Discover learning resources from multiple platforms.
+- Track learning progress and development goals.
+
+5. 💻 Coding Practice & Live Contests
+
+- Interactive JavaScript-based coding practice.
+- Data Structures and Algorithms practice.
+- Web Worker-based code execution with timeout protection.
+- Live Codeforces contest schedule.
+- Improve problem-solving and programming skills.
+
+6. 🛠️ Project Hub
+
+- Discover and showcase student projects.
+- Collaborate with other developers.
+- Create and manage project milestones.
+- Share project progress and submission snapshots.
+- Build practical engineering experience.
+
+7. 🏆 Hackathon Hub & Team Collaboration
+
+- Discover hackathons and innovation opportunities.
+- Create and join project teams.
+- Secure 12-character team invitation codes.
+- Track team milestones and submissions.
+- Collaborate on innovative solutions.
+
+8. 👥 Student Community
+
+- Student discussions and knowledge sharing.
+- Threaded community conversations.
+- Project feedback and peer-review requests.
+- Bookmark useful discussions.
+- Connect and learn through collaboration.
+
+9. 📄 Resume & Portfolio Studio
+
+- Create professional ATS-friendly resumes.
+- Multiple resume templates.
+- Build shareable public portfolio pages.
+- Showcase technical skills, projects, and achievements.
+- Strengthen professional identity.
+
+10. 📅 Student Productivity Suite
+
+- Personal study planner.
+- Notes and task management.
+- Deadline tracking.
+- Unified notifications.
+- Academic and career activity organization.
+
+11. 🔔 Notifications & Administration
+
+- Centralized notification management.
+- API connector synchronization.
+- Content moderation.
+- Administrative management tools.
+
+---
+
+🛠️ Technology Stack
+
+Layer| Technologies
+Frontend| React 19, TypeScript, Vite 6
+Styling| Tailwind CSS 4
+Backend| Node.js, Express 4
+Database| PostgreSQL
+ORM| Drizzle ORM
+Authentication| Cookie-based sessions, optional Firebase Auth
+AI Integration| Google Gemini API
+Coding Environment| JavaScript Web Workers
+External Integrations| GitHub, DEV/Forem, Stack Exchange, Codeforces, Greenhouse, Lever
+Testing| Automated test suite
+Deployment| Render
+
+---
+
+🔐 Security & Reliability
+
+- HttpOnly cookie-based session authentication.
+- SameSite cookie protection.
+- Server-side AI API integration.
+- Centralized external API integration layer.
+- TTL-based caching.
+- Retry handling and rate limiting.
+- Graceful degradation for optional integrations.
+- Protected coding execution with timeout controls.
+
+---
+
+🌍 What Makes StudentHub Different?
+
+One Platform. Multiple Possibilities. One Student Journey.
+
+- Learn: Access structured roadmaps and quality learning resources.
+- Practice: Improve programming and problem-solving skills.
+- Build: Develop real-world projects and engineering experience.
+- Explore: Discover internships, scholarships, jobs, and hackathons.
+- Collaborate: Connect with students and build innovative solutions.
+- Prepare: Create professional resumes and portfolios.
+- Grow: Receive AI-assisted career guidance and track progress.
+
+StudentHub connects the entire student development journey—from learning the fundamentals to preparing for professional opportunities.
+
+---
+
+🔌 Optional API Integrations
+
+StudentHub supports optional API integrations to extend its capabilities:
+
+- Google Gemini API – AI career mentoring.
+- YouTube Data API – Tutorial and playlist discovery.
+- Adzuna API – Internship and fresher job discovery.
+- GitHub Token – Enhanced GitHub API access.
+- Stack Exchange API Key – Increased API quota.
+
+The platform also integrates with several public APIs and official opportunity portals.
+
+---
+
+🚀 Our Vision
+
+To build a unified digital ecosystem that empowers students to become skilled, innovative, collaborative, and career-ready professionals.
+
+We envision a future where students don't have to search across countless platforms to find learning resources, opportunities, or career guidance.
+
+Everything they need to learn, build, collaborate, and grow should be available in one place.
+
+---
+
+💙 StudentHub
+
+From Classroom Learning to Real-World Opportunities.
+
+Learn. Build. Grow. Get Hired.
